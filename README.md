@@ -1,10 +1,10 @@
 # Bastion Field — Android Test Build
 
-[**Download Bastion Field v1.0.5 APK (64-bit ARM)**](https://github.com/AdamuSulaiman-Codes/bastion-field-releases/releases/download/v1.0.5-field-test/BastionField-v1.0.5-field-test.apk)
+[**Download Bastion Field v1.0.6 APK (64-bit ARM)**](https://github.com/AdamuSulaiman-Codes/bastion-field-releases/releases/download/v1.0.6-field-test/BastionField-v1.0.6-field-test.apk)
 
 - Android 7.0+
 - Allow “Install unknown apps” when prompted
-- SHA-256: `d1e956d2da502c659767184418bce4301e4baef48d74f0c4867edf46bb385c9c`
+- SHA-256: `7bfcc05e87a882cf24a3d690281cda1634f0cb7ecddcedb651baaf8f6d7c8083`
 
 ## Test access
 
